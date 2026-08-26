@@ -18,7 +18,7 @@ int func(vector<int> vec){
   return max_len;
 }
 int main(){
-  vector<int> arr={1,-2,2,4};
+  vector<int> arr={-1,3,4,5,-2,-3};
   int max_len=func(arr);
   cout<<"Length of subarray with largest sum is: "<<max_len;
 }
